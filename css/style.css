@@ -1,0 +1,56 @@
+:root {
+    --color-negro: #1E1E1E;
+    --color-verde-oscuro: #0b6e4f;
+    --color-verde-medio: #2e8b57;
+    --color-dorado: #D4AF37;
+    --color-blanco: #f2f2f2;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: var(--color-blanco);
+    font-family: "Segoe UI";
+    color: var(--color-blanco);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    position: relative;
+}
+
+main {
+    display: grid;
+    background-color: var(--color-negro);
+    border-radius: 12px;
+    justify-items: center;
+    padding: 25px 40px;  
+    gap: 20px;
+}
+
+.link {
+    background-color: var(--color-verde-medio);
+    width: 200px;
+    text-align: center;
+    border-radius: 8px;
+    transition: all 0.2s;
+    padding: 8px 10px;
+    display: flex;
+}
+
+.link a {
+    text-decoration: none;
+    color: inherit;
+    width: 200px;
+    flex: 1;
+}
+
+.link:hover {
+    background-color: var(--color-verde-oscuro);
+    cursor: pointer;
+}
