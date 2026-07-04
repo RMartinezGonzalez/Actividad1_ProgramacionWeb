@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora Votacion</title>
+    <link rel="stylesheet" href="./css/ejercicio13.css">
+    <script src="./js/ejercicio13.js"></script>
+</head>
+<body>
+    <p class="mensaje-error"></p>
+    <main>
+
+        <h1>Calculador Votación</h1>
+        <form class="contenido">
+            <div class="input">
+                <label class="nombre-edad" for="">Ingrese su edad:</label>
+                <input id="edad" type="number" min="0" required placeholder="Edad">
+            </div>
+            <div class="input"><p class="flecha">→</p></div>
+            <div class="input">
+                <label for="" class="nombre-votar">¿Puede Votar?</label>
+                <input id="votar" type="text" readonly>
+            </div>
+            <div class="convertir-box">
+                <button onclick="convertir()" class="convertir" type="button">Verificar</button>
+            </div>
+        </form>
+    </main>
+</body>
+</html>

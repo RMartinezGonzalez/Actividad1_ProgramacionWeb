@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora K - M</title>
+    <link rel="stylesheet" href="./css/ejercicio11.css">
+    <script src="./js/ejercicio11.js"></script>
+</head>
+<body>
+    <p class="mensaje-error"></p>
+    <main>
+
+        <h1>Calculadora Kilometros a Millas</h1>
+        <form class="contenido">
+            <div class="input">
+                <label class="nombre-kilometros" for="">Kilometros</label>
+                <input id="kilometros" type="number" min="0" required>
+            </div>
+            <div class="input"><p class="flecha">→</p></div>
+            <div class="input">
+                <label for="" class="nombre-millas">Millas</label>
+                <input id="millas" type="number" readonly>
+            </div>
+            <div class="convertir-box">
+                <button onclick="convertir()" class="convertir" type="button">Convertir</button>
+            </div>
+        </form>
+    </main>
+</body>
+</html>
