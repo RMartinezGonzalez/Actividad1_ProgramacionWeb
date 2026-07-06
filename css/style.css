@@ -20,7 +20,8 @@ body {
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    height: 100vh;
+    /* height: 100vh; */
+    margin: 15px 0;
     position: relative;
     gap: 30px;
 }
@@ -71,4 +72,15 @@ main {
 .doble {
     grid-column: 1 / 3;
     width: auto;
+}
+
+@media (max-width: 600px) {
+    main {
+        /* width: 300px; */
+        grid-template-columns: 1fr;
+    }
+
+    .doble {
+        grid-column: 1 / 2;
+    }
 }

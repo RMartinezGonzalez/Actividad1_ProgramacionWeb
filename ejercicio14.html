@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora Votacion</title>
+    <link rel="stylesheet" href="./css/ejercicio14.css">
+    <script src="./js/ejercicio14.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Comparador de Números</h1>
+        <p>Ingrese los números que quiera</p>
+    </header>
+    <main>
+        <form class="formulario-numeros">
+            <div class="numeros-input">
+                <label>Ingrese numeros:</label>
+                <div class="numero-ingresado">
+                    <input class="numero-ingresado-input" id="numero" type="number" placeholder="Ingresa un número" required>
+                    <button class="ingresar" type="button" onclick="ingresar()">Ingresar</button>
+                </div>
+            </div>
+            <div class="operaciones">
+                <button class="numero-mayor" type="button" onclick="calcularMayor()">Calcular número mayor</button>
+                <button class="numero-menor" type="button" onclick="calcularMenor()">Calcular número menor</button>
+                <button class="numero-promedio" type="button" onclick="calcularPromedio()">Calcular promedio</button>
+            </div>
+            <div class="resultado">
+                <label for="">Resultado:</label>
+                <div class="resultado-container">
+                    <input class="resultado-input" type="text" readonly>
+                    <button class="limpiar" type="button" onclick="limpiar()">Limpiar</button>
+                </div>
+            </div>
+
+        </form>
+    </main>
+</body>
+</html>
