@@ -1,12 +1,30 @@
 
 let inputIngresado = document.querySelector('.numero-ingresado-input');
 let inputResultado = document.querySelector('.resultado-input');
+let advertencia = document.querySelector('.advertencia');
 let datosIngresados = []
 
 function ingresar() {
     // console.log(inputIngresado.value);
-    datosIngresados.push(inputIngresado.value);
-    inputIngresado.value = '';
+    datosIngresados = inputIngresado.value.split(',').map(dato => Number(dato.trim()));
+
+    let error = false;
+
+    datosIngresados.forEach(dato => {
+        if(Number.isNaN(dato)){
+            error = true;
+        }
+    });
+
+    if(error) {
+        datosIngresados = [0];
+        advertencia.textContent = 'Ingresa un número válido';
+        advertencia.style.color = 'red';
+        setTimeout(() => {
+            advertencia.textContent = 'Ingrese numeros:';
+            advertencia.style.color = '#FFF0F5';
+        }, 2000);
+    }
 }
 
 function calcularMayor() {
@@ -34,8 +52,9 @@ function calcularPromedio() {
 }
 
 function limpiar() {
-    datosIngresados = []
+    datosIngresados = [0]
     inputResultado.value = '';
+    inputIngresado.value = '';
 }
 
 function mostrar() {
